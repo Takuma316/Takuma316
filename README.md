@@ -16,11 +16,11 @@ Here are some ideas to get you started:
 -->
 
 ## About Me
-- Java,Pythonを中心に、バックエンド開発をメインとして学習しています。プログラミング学習はゼロから始めて、現在半年ほどになります。現在は、基礎力を高めるために自分の力でコードを書くところに注力しています。
+Java,Pythonを中心に、バックエンド開発をメインとして学習しています。プログラミング学習はゼロから始めて、現在半年ほどになります。現在は、基礎力を高めるために自分の力でコードを書くところに注力しています。
 
-## Future Goals
-- 個人開発やチーム開発の経験を通じて、自分で設計を考え、実装・テスト・改善まで一貫して取り組めるエンジニア
-- AIを活用した効率的な開発
+## Projects
+- https://github.com/Takuma316/Employee-Development-System
+- https://github.com/Takuma316/LLM-Aplication
 
 ## Languages
 - Python
@@ -30,3 +30,7 @@ Here are some ideas to get you started:
 - Spring Framework
 - Typescript
 - React
+
+## Future Goals
+- 個人開発やチーム開発の経験を通じて、自分で設計を考え、実装・テスト・改善まで一貫して取り組めるエンジニア
+- AIを活用した効率的な開発
