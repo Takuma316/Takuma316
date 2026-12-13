@@ -14,3 +14,19 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+##About Me
+Java,Pythonを中心に、バックエンド開発をメインとして学習しています。プログラミング学習はゼロから始めて、現在半年ほどになります。
+
+##Future Goals
+- 個人開発やチーム開発の経験を通じて、自分で設計を考え、実装・テスト・改善まで一貫して取り組めるエンジニア
+- AIを活用した効率的な開発
+
+##Languages
+- Python
+- Java
+
+##Currently Learning
+- Spring Framework
+- Typescript
+- React
