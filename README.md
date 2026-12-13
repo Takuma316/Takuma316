@@ -15,18 +15,18 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-##About Me
-- Java,Pythonを中心に、バックエンド開発をメインとして学習しています。プログラミング学習はゼロから始めて、現在半年ほどになります。
+## About Me
+- Java,Pythonを中心に、バックエンド開発をメインとして学習しています。プログラミング学習はゼロから始めて、現在半年ほどになります。現在は、基礎力を高めるために自分の力でコードを書くところに注力しています。
 
-##Future Goals
+## Future Goals
 - 個人開発やチーム開発の経験を通じて、自分で設計を考え、実装・テスト・改善まで一貫して取り組めるエンジニア
 - AIを活用した効率的な開発
 
-##Languages
+## Languages
 - Python
 - Java
 
-##Currently Learning
+## Currently Learning
 - Spring Framework
 - Typescript
 - React
